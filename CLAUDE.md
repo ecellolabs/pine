@@ -75,6 +75,8 @@ Shipped sets: `s0` (3 reference samples, ~$0.01), `s1` (RAPTOR figure question o
 `s2` (`s0` + 7 documents picked for diversity: all 7 document types, every evidence source
 and answer format, two image-only decks, two unanswerable questions, 17-76 pages per
 document, 287 pages in total, ~$0.10 per batch).
+`s5` (40 questions on 10 PDFs for the oracle-evidence runs of E11: each sample also carries `oracle_pages`,
+the gold pages or, for the 9 unanswerable questions, a near-miss decoy; run with `usage/B2_oracle.py`).
 To define a new replicable set, copy `sample_sets/s0.json`, change `name`, list
 the exact `doc_id` (PDF file name) and verbatim `question` text, then use
 `--max-samples <name>`. The visual page is for inspection of a few runs; for a
